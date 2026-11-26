@@ -11,7 +11,8 @@ You can find me at LinkedIn here: www.linkedin.com/in/nik-pluzek-92a1b1296
 For more info about me and my skills, here is my CV:
 [Nikodem-Pluzek-CV.pdf](https://github.com/user-attachments/files/29097311/Nikodem-Pluzek-CV.pdf)
 
-
+<h2>My Website!</h2>
+Check out my own website here! https://nikpluzek.com
 <!--
 **NikPluzek/NikPluzek** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
